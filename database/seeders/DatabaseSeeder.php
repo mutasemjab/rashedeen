@@ -14,6 +14,15 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
-        $this->call(PermissionSeeder::class);
+        $this->call([
+            PermissionSeeder::class,
+            SheikhSeeder::class,
+            AdhkarCategorySeeder::class,
+            AdhkarSeeder::class,
+            SermonSeeder::class,
+            LessonCategorySeeder::class,
+            LessonSeeder::class,
+            CompetitionSeeder::class,
+        ]);
     }
 }
